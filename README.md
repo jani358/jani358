@@ -11,7 +11,7 @@
 
 I mostly build backend systems that have to stay **correct under concurrency**. A payment can't be counted twice, a queue can't give two people the same number, and a booking site can't sell one slot twice.
 
-- Day job, 3+ years as a full-stack engineer: a real-money iGaming platform we're moving off a Node.js/MongoDB monolith onto **20 Go services + an API gateway**, with Kafka, PostgreSQL and Redis. 12,299 users and 584K records are migrating, and it ships with GitHub Actions and ArgoCD on K3s/AWS.
+- Day job, 3.5+ years as a full-stack engineer: a real-money iGaming platform we're moving off a Node.js/MongoDB monolith onto **20 Go services + an API gateway**, with Kafka, PostgreSQL and Redis. 12,299 users and 584K records are migrating, and it ships with GitHub Actions and ArgoCD on K3s/AWS.
 - After hours I build full products, with CI and tests, and an eval or a load test where a claim needs one. That's where I learn the most. The two newest are in Python: a RAG service and a LangGraph agent.
 - I use Claude Code and Cursor every day. Their code gets reviewed like anyone else's.
 
